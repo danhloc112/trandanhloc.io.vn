@@ -1,0 +1,12 @@
+AI Chat Navigator
+🚀 Tired of scrolling? AI Navigator dramatically improves your experience on platforms like ChatGPT, Gemini, Claude AI and Perplexity by offering smart navigation tools.
+
+✨ Key Features:
+
+Quick Jump Buttons: Instantly jump to the first, last, next, or previous user message with a smooth scroll.
+
+Visual Timeline: See all your prompts on a clean, vertical timeline. Hover for a preview (30 chars) and click to navigate directly.
+
+Modern Settings Popup: Customize everything! Adjust the position, size, opacity, and colors of both the Buttons and the Timeline using a friendly, blue-themed interface. Choose to display either the Buttons or the Timeline, but not both.
+
+Stop wasting time searching for your last prompt. Navigate your AI conversations like a pro!

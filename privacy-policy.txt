@@ -1,0 +1,28 @@
+Privacy Policy for AI Chat Navigator
+Last updated: November 05, 2025
+
+Your privacy is important to us. This Privacy Policy explains how AI Chat Navigator ("we," "us," or "our") handles your information. Our extension is designed to be completely private and secure.
+
+1. No Data Collection
+AI Chat Navigator does not collect, store, transmit, or share any of your personal data. We have no interest in your information. The extension's functionality is performed entirely on your local computer (client-side).
+
+We do not track your browsing history.
+We do not read or store your AI chat conversations.
+We do not collect any personal identifiers, IP addresses, or user information.
+2. How the Extension Works
+AI Chat Navigator operates by adding HTML elements (buttons and a timeline) to the web pages of supported AI chat services directly in your browser. It only interacts with the page content to provide its features and does not send any of this information to any external server or service.
+
+3. Settings and Configuration
+Any settings you configure, such as the color or position of the navigation elements, are saved locally in your browser's storage (e.g., `chrome.storage.local`). This data remains on your computer and is never accessed by us or sent over the network.
+
+4. Third-Party Services
+The extension does not use any third-party analytics, advertising, or tracking services.
+
+5. "Buy Me a Coffee" Link
+The extension's landing page contains a link to "Buy Me a Coffee," a third-party service that allows you to support our development. If you choose to click this link and make a donation, you will be subject to the privacy policy of "Buy Me a Coffee." We do not receive any of your personal payment information from them, only the name you provide and the amount of the donation.
+
+6. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
+
+6. Contact Us
+If you have any questions about this Privacy Policy, you can contact us. However, as we do not collect any data, privacy-related inquiries are generally not applicable.

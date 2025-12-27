@@ -1,0 +1,15 @@
+Smart TOC Sidebar - Visual Navigation & Article Map
+
+Transform your reading experience on long-form content. Smart TOC Sidebar automatically scans the current page and generates a sleek, non-intrusive sidebar that visualizes the article structure as a timeline.
+
+Key Features:
+
+⚡ Visual Timeline: Headings are represented by dashes of varying lengths (H1 vs H6), giving you an instant visual map of the article's length and structure.
+
+📖 Interactive Table of Contents: Hover or click the sidebar to reveal the full text of headings. Clicking any item triggers a smooth scroll directly to that section.
+
+🧠 Smart Detection: No more clutter. The extension intelligently detects if the current page is a blog post or article. If it's a homepage or non-content page, the sidebar automatically hides itself.
+
+🎨 Fully Customizable: Make it yours. Adjust the sidebar position (Left/Right), change the offset distance, and customize the colors of the dashes and text to match your preference.
+
+⛔ Domain Blacklist: Have specific sites where you don't want the sidebar? Simply add them to the blacklist, and Smart TOC Sidebar will respect your choice.
